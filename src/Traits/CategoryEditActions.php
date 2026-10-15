@@ -161,7 +161,7 @@ trait CategoryEditActions
         $this->reset("title", "slug", "cover", "short", "description", "coverUrl", "categoryId", "parentId");
     }
 
-    protected function checkAuth(string $action, ServiceCategoryInterface $category = null): bool
+    protected function checkAuth(string $action, ?ServiceCategoryInterface $category = null): bool
     {
         try {
             $categoryModelClass = config("service-catalog.customCategoryModel") ?? ServiceCategory::class;
@@ -175,7 +175,7 @@ trait CategoryEditActions
         }
     }
 
-    protected function findModel(int $id = null): ?ServiceCategoryInterface
+    protected function findModel(?int $id = null): ?ServiceCategoryInterface
     {
         $categoryModelClass = config("service-catalog.customCategoryModel") ?? ServiceCategory::class;
         if ($id) { $category = $categoryModelClass::find($id); }

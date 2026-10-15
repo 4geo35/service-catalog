@@ -170,7 +170,7 @@ trait ServiceEditActions
         $this->reset(["title", "slug", "short", "cover", "coverUrl", "serviceId"]);
     }
 
-    protected function checkAuth(string $action, ServiceInterface $service = null): bool
+    protected function checkAuth(string $action, ?ServiceInterface $service = null): bool
     {
         try {
             $serviceModelClass = config("service-catalog.customServiceModel") ?? Service::class;

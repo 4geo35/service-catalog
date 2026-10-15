@@ -1,7 +1,7 @@
 <?php
 
 return [
-    // Web
+    // Settings
     "categoryPagePrefix" => "service-catalog",
     "servicePagePrefix" => "services",
     "useBreadcrumbs" => true,
@@ -15,8 +15,7 @@ return [
     "useSplitPage" => false,
     "useImageOnShowPage" => true,
 
-    "customCatalogWebController" => null,
-    "customWebServiceListComponent" => null,
+    "allowedBlocks" => [],
 
     // Forms
     "disableForm" => false,
@@ -29,30 +28,33 @@ return [
         ],
     ],
     "formExternalExceptions" => ["service-request"],
-    "customWebServiceFormComponent" => null,
-    "customServiceRequestRecordModel" => null,
 
-    // Settings
-    "allowedBlocks" => [],
-
-    // Admin
+    // Models
     "customCategoryModel" => null,
     "customCategoryModelObserver" => null,
 
     "customServiceModel" => null,
     "customServiceModelObserver" => null,
 
+    "customServiceRequestRecordModel" => null,
+
+    // Controllers
+    "customCatalogWebController" => null,
+
     "customAdminCategoryController" => null,
     "customAdminServiceController" => null,
 
-    // Facades
-    "customCategoryActionsManager" => null,
+    // Wire Components
+    "customWebServiceListComponent" => null,
+    "customWebServiceFormComponent" => null,
 
-    // Components
     "customAdminCategoryListComponent" => null,
     "customAdminCategoryShowComponent" => null,
     "customAdminServiceListComponent" => null,
     "customAdminServiceShowComponent" => null,
+
+    // Facades
+    "customCategoryActionsManager" => null,
 
     // Policy
     "categoryPolicyTitle" => "Управление категориями услуг",
