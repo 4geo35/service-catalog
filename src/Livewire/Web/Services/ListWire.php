@@ -23,6 +23,7 @@ class ListWire extends Component
         $services = $serviceClass::query()
             ->with("image")
             ->whereIn('id', $sIds)
+            ->whereNotNull("published_at")
             ->orderBy("priority")
             ->orderBy("title")
             ->paginate(config("service-catalog.servicePerPage"));
